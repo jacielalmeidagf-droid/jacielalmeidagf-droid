@@ -1,158 +1,21 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0d1117,50:17122b,100:4c1d95&text=Jaciel%20Almeida&fontColor=ffffff&fontSize=36&fontAlignY=42&desc=Estudante%20de%20Front-end&descAlignY=65&descSize=16&animation=fadeIn" alt="Banner do perfil" />
+# Olá, sou Jaciel Almeida
 
-Olá, eu sou o Jaciel 👋
+Sou estudante de desenvolvimento front-end pelo Programa Trilhas do Maranhão. Comecei praticando lógica de programação com JavaScript. Hoje desenvolvo páginas responsivas, formulários com validação e aplicações em React. Gosto de aprender construindo projetos e de usar o Git para acompanhar a evolução do código.
 
-Estudante de Front-end | JavaScript em aprendizado
+[Portfólio](https://meu-portfoliof.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/jaciel-almeida-8b8b38440/)
 
+## Tecnologias
 
+- **Na prática** — HTML, CSS, JavaScript, Git e GitHub.
+- **Em estudo** — TypeScript, React e integração com APIs.
+- **Contato inicial** — C e Java.
 
+## Projetos
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div>
-
-
-
-
-Sobre mim
-
-Sou estudante de Front-end pelo programa Trilhas do Maranhão e estou construindo minha base em desenvolvimento web.
-
-Atualmente, estudo HTML, CSS e JavaScript. Também tenho contato inicial com C e Java, mas meu foco principal é evoluir no Front-end.
-
-Gosto de aprender criando projetos simples, testar ideias e melhorar a cada nova versão.
-
-O que estou estudando
-
-<div align="center">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div>
-
-Projeto em destaque
-
-
-
-Sistema de Gamers
-
-Sistema de gerenciamento de equipe de gamers feito em JavaScript para execução no terminal.
-
-O projeto permite:
-
-•
-Cadastrar jogadores;
-
-•
-Excluir jogadores;
-
-•
-Visualizar a equipe;
-
-•
-Calcular a média de pontuação;
-
-•
-Atualizar os pontos dos jogadores.
-
-Minha meta
-
-
-Evoluir um pouco a cada dia e transformar aprendizado em projetos reais.
-
-<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1800&color=BC8CFF&center=true&vCenter=true&width=500&lines=Aprendendo+Front-end;Criando+meus+primeiros+projetos;Um+commit+de+cada+vez" alt="Animação de texto" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-</div>
-
+| Projeto | O que fiz | Links |
+| --- | --- | --- |
+| Formulário com Validação | Formulário responsivo do Desafio 2 com validação de quatro campos. | [Demonstração](https://formulario-inscricaof.netlify.app/) · [Código](https://github.com/jacielalmeidagf-droid/desafio-formulario) |
+| MakeItHappen | Lista de tarefas em React e TypeScript com edição, filtros e persistência no navegador. | [Demonstração](https://makelt-happen.netlify.app/) · [Código](https://github.com/jacielalmeidagf-droid/make-it-happen-trilhas) |
+| Sistema de Gamers | Gerenciamento de equipe com busca por nome, pontuação e versões para web e terminal. | [Demonstração](https://sistema-gamers.netlify.app/) · [Código](https://github.com/jacielalmeidagf-droid/Atividade-Final-O-Patch-de-Atualiza-o) |
+| MyGamesDiary | Diário de jogos com biblioteca, avaliações e listas personalizadas. | [Demonstração](https://stupendous-bonbon-75b8ce.netlify.app/) · [Código](https://github.com/jacielalmeidagf-droid/my-games-diary-trilhas) |
+| Calculadora | Quatro operações em JavaScript com teclado montado em CSS Grid. | [Demonstração](https://venerable-dango-989111.netlify.app/) · [Código](https://github.com/jacielalmeidagf-droid/calculadora-trilhas) |
